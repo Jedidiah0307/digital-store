@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalStore — Premium Digital Products</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">DigitalStore</a>
+            <ul class="nav-links">
+                <li><a href="#products">Products</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <button class="btn btn-nav" id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-badge">New Collection Available</div>
+            <h1>Premium Digital Products<br>for Creators & Teams</h1>
+            <p class="hero-sub">Discover templates, tools, and resources designed to supercharge your workflow. Instant download, lifetime access.</p>
+            <div class="hero-actions">
+                <a href="#products" class="btn btn-primary btn-lg">Browse Products</a>
+                <a href="#features" class="btn btn-ghost btn-lg">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><strong>2,500+</strong><span>Happy Customers</span></div>
+                <div class="stat"><strong>50+</strong><span>Premium Products</span></div>
+                <div class="stat"><strong>4.9/5</strong><span>Average Rating</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Products</h2>
+                <p>Handpicked digital goods ready for instant download</p>
+            </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="template">Templates</button>
+                <button class="filter-btn" data-filter="ebook">E-Books</button>
+                <button class="filter-btn" data-filter="toolkit">Toolkits</button>
+                <button class="filter-btn" data-filter="course">Courses</button>
+            </div>
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+    </section>
+
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Us</h2>
+                <p>We deliver quality digital products with unmatched support</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Instant Download</h3>
+                    <p>Get your files immediately after purchase. No waiting, no delays.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Free Updates</h3>
+                    <p>All products include lifetime updates at no extra cost.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Secure Payment</h3>
+                    <p>256-bit SSL encryption. Your payment info is always safe.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>24/7 Support</h3>
+                    <p>Got questions? Our team is here to help anytime.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Money-Back Guarantee</h3>
+                    <p>Not satisfied? Full refund within 30 days, no questions asked.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Professional Quality</h3>
+                    <p>Crafted by experts. Every detail is polished and tested.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Real reviews from real people</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Absolutely love the templates I purchased. Saved me hours of work and the quality is outstanding."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">SK</div>
+                        <div><strong>Sarah Kim</strong><span>UI Designer</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The e-book on marketing strategies completely transformed my approach. Already seeing results!"</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">JM</div>
+                        <div><strong>James Mitchell</strong><span>Startup Founder</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Best digital products I've ever bought. The attention to detail and included resources are top-notch."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">AR</div>
+                        <div><strong>Aisha Rahman</strong><span>Freelancer</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How do I receive my purchase?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>After completing your payment, you'll receive an email with a download link instantly. You can also access all your purchases from your account dashboard at any time.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What payment methods do you accept?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and Apple Pay. All transactions are processed securely through Stripe.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I use the products commercially?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! All our products come with a commercial license. You can use them in personal and commercial projects. However, you cannot resell or redistribute the original files.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer refunds?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 30-day money-back guarantee. If you're not satisfied with your purchase, simply contact our support team and we'll process a full refund.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Will I receive updates?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. All products include free lifetime updates. When we improve a product or add new features, you'll be notified via email and can re-download the latest version.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <p>Join thousands of creators who trust DigitalStore for premium digital products.</p>
+            <a href="#products" class="btn btn-primary btn-lg">Shop Now</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">DigitalStore</a>
+                <p>Premium digital products for modern creators and teams.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Products</h4>
+                <a href="#">Templates</a>
+                <a href="#">E-Books</a>
+                <a href="#">Toolkits</a>
+                <a href="#">Courses</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Blog</a>
+                <a href="#">Careers</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 DigitalStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="product-modal">
+        <div class="modal">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image" id="modal-image"></div>
+                <div class="modal-info">
+                    <span class="modal-category" id="modal-category"></span>
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-description"></p>
+                    <ul class="modal-features" id="modal-features"></ul>
+                    <div class="modal-price-row">
+                        <span class="modal-price" id="modal-price"></span>
+                        <button class="btn btn-primary" id="modal-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
